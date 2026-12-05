@@ -1,4 +1,4 @@
-### Hi, I'm Stephen Collins 👋
+### Hi, I'm Stephen Collins 
 
 **Cybersecurity & cloud security professional** in Nashville, TN. I build security automation, serverless data pipelines and detection content, and I write them up the way a production team would: threat model, runbook, incident log, tests.
 
