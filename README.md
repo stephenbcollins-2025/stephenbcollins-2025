@@ -5,7 +5,7 @@
 - 🔐 Focus: SOC operations · cloud security (AWS) · GRC (NIST CSF, CIS, SOC 2, PCI-DSS)
 - 🧪 CompTIA Security+ (DoD 8570 IAT II) · CompTIA A+ · Google Cybersecurity Certificate
 - 📚 In progress: AWS Solutions Architect Associate · CISSP track · B.S. Cybersecurity Management (MTSU)
-- 🎓 Vanderbilt University Cybersecurity Boot Camp, top of cohort
+- 🎓 University of Tennessee, Middle Tennessee State University, Vanderbilt University Cybersecurity Boot Camp, top of cohort
 - 💼 Background: financial-services compliance (PCI-DSS, SOX), fleet and physical security operations, enterprise customer success at Dell Technologies
 - 🤝 Open to SOC analyst, cloud security, GRC and security engineering roles (remote or relocation)
 
