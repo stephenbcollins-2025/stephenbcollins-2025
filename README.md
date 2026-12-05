@@ -15,14 +15,12 @@
 
 | Project | What it shows |
 |---|---|
-| [**Security-AI-Notes**](https://github.com/stephenbcollins-2025/Security-AI-Notes) | Practical cybersecurity and AI-security study guide: OWASP, prompt injection, LLM security, Linux, networking, blue-team commands |
-
-<!-- Projects hidden until their repos are public. Move each row back into the table above when it goes live.
 | [**market-intelligence-pipeline**](https://github.com/stephenbcollins-2025/market-intelligence-pipeline) | Serverless webhook pipeline (TradingView → Apps Script → Sheets) feeding scheduled AI briefings. STRIDE threat model mapped to NIST CSF / CIS / OWASP, fail-closed auth, formula-injection defense, rate-limit back-off, blameless incident log, unit tests + CI secret scanning |
 | [**aws-security-baseline**](https://github.com/stephenbcollins-2025/aws-security-baseline) | Terraform for CloudTrail, GuardDuty, AWS Config (15 rules), KMS and ATT&CK-mapped CloudWatch alarms; boto3 auditor tested with moto; four cloud incident playbooks; Checkov-clean |
 | [**splunk-detections-mitre**](https://github.com/stephenbcollins-2025/splunk-detections-mitre) | 10 Splunk detections along the ransomware kill chain, written as detection-as-code with ATT&CK mapping, tuning notes and response runbooks; CI-validated, ATT&CK Navigator layer |
 | [**grc-starter-kit**](https://github.com/stephenbcollins-2025/grc-starter-kit) | NIST CSF 2.0 gap assessment, scored risk register, crosswalk across 5 frameworks (CSF, CIS, ISO 27001, SOC 2, PCI DSS), policies, SOC 2 evidence checklist, generated leadership report |
--->
+| [**Security-AI-Notes**](https://github.com/stephenbcollins-2025/Security-AI-Notes) | Practical cybersecurity and AI-security study guide: OWASP, prompt injection, LLM security, Linux, networking, blue-team commands |
+
 
 ### 🛠️ Toolbox
 
