@@ -20,6 +20,11 @@
 | [**splunk-detections-mitre**](https://github.com/stephenbcollins-2025/splunk-detections-mitre) | 10 Splunk detections along the ransomware kill chain, written as detection-as-code with ATT&CK mapping, tuning notes and response runbooks; CI-validated, ATT&CK Navigator layer |
 | [**grc-starter-kit**](https://github.com/stephenbcollins-2025/grc-starter-kit) | NIST CSF 2.0 gap assessment, scored risk register, crosswalk across 5 frameworks (CSF, CIS, ISO 27001, SOC 2, PCI DSS), policies, SOC 2 evidence checklist, generated leadership report |
 | [**security-ai-field-guide**](https://github.com/stephenbcollins-2025/security-ai-field-guide) · [site](https://stephenbcollins-2025.github.io/security-ai-field-guide/) | Practical cybersecurity and AI-security study guide: OWASP, prompt injection, LLM security, Linux, networking, blue-team commands |
+| [**audiobook-pipeline**](https://github.com/stephenbcollins-2025/audiobook-pipeline) | Python pipeline that turns a Markdown manuscript into a chaptered audiobook with an offline TTS model: text normalization, SHA-256-pinned model files, no-shell ffmpeg calls, loudness normalization, ID3 chapter markers; 27 tests, pip-audit and gitleaks in CI |
+
+### 📖 Publications
+
+**Chedaverse: The Trading Guide** (self-published, 2026). A rulebook for trading micro futures, built around hard risk limits, a go/no-go gate and a weekly review of rule breaks. The 3 h 48 min audio edition was produced with the audiobook pipeline above.
 
 
 ### 🛠️ Toolbox
