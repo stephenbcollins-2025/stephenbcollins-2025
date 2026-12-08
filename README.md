@@ -1,13 +1,14 @@
-### Hi, I'm Stephen Collins 
+### Hi, I'm Stephen Collins
 
-**Cybersecurity & cloud security professional** in Nashville, TN. I build security automation, serverless data pipelines and detection content, and I write them up the way a production team would: threat model, runbook, incident log, tests.
+**Cybersecurity and cloud security professional** in Nashville, TN. I build cloud detections, detection-as-code and GRC tooling, and I test what I build: 10 ATT&CK-mapped Splunk rules with Sigma twins, a Checkov-clean AWS baseline, a six-framework control crosswalk, and CI on every repo.
 
-- 🔐 Focus: SOC operations · cloud security (AWS) · GRC (NIST CSF, CIS, SOC 2, PCI-DSS)
+- 🔐 Focus: SOC operations · cloud security (AWS) · detection engineering · GRC (NIST CSF 2.0, CIS, SOC 2, PCI DSS, HIPAA)
 - 🧪 CompTIA Security+ (DoD 8570 IAT II) · CompTIA A+ · Google Cybersecurity Certificate
 - 📚 In progress: AWS Solutions Architect Associate · CISSP track · B.S. Cybersecurity Management (MTSU)
-- 🎓 University of Tennessee, Middle Tennessee State University, Vanderbilt University Cybersecurity Boot Camp, top of cohort
-- 💼 Background: financial-services compliance (PCI-DSS, SOX), fleet and physical security operations, enterprise customer success at Dell Technologies
+- 🎓 University of Tennessee · Middle Tennessee State University · Vanderbilt University Cybersecurity Boot Camp, top of cohort
+- 💼 Background: financial-services compliance (PCI DSS, SOX), fleet and physical security operations, enterprise customer success at Dell Technologies
 - 🤝 Open to SOC analyst, cloud security, GRC and security engineering roles (remote or relocation)
+- 🛠️ Currently: deploying the AWS baseline to a sandbox for evidence, running the Splunk rules against public attack data, and studying for AWS SAA
 
 ---
 
@@ -15,24 +16,18 @@
 
 | Project | What it shows |
 |---|---|
-| [**market-intelligence-pipeline**](https://github.com/stephenbcollins-2025/market-intelligence-pipeline) | Serverless webhook pipeline (TradingView → Apps Script → Sheets) feeding scheduled AI briefings. STRIDE threat model mapped to NIST CSF / CIS / OWASP, fail-closed auth, formula-injection defense, rate-limit back-off, blameless incident log, unit tests + CI secret scanning |
-| [**aws-security-baseline**](https://github.com/stephenbcollins-2025/aws-security-baseline) | Terraform for CloudTrail, GuardDuty, AWS Config (15 rules), KMS and ATT&CK-mapped CloudWatch alarms; boto3 auditor tested with moto; four cloud incident playbooks; Checkov-clean |
-| [**splunk-detections-mitre**](https://github.com/stephenbcollins-2025/splunk-detections-mitre) | 10 Splunk detections along the ransomware kill chain, written as detection-as-code with ATT&CK mapping, tuning notes and response runbooks; CI-validated, ATT&CK Navigator layer |
-| [**grc-starter-kit**](https://github.com/stephenbcollins-2025/grc-starter-kit) | NIST CSF 2.0 gap assessment, scored risk register, crosswalk across 5 frameworks (CSF, CIS, ISO 27001, SOC 2, PCI DSS), policies, SOC 2 evidence checklist, generated leadership report |
-| [**security-ai-field-guide**](https://github.com/stephenbcollins-2025/security-ai-field-guide) · [site](https://stephenbcollins-2025.github.io/security-ai-field-guide/) | Practical cybersecurity and AI-security study guide: OWASP, prompt injection, LLM security, Linux, networking, blue-team commands |
-| [**audiobook-pipeline**](https://github.com/stephenbcollins-2025/audiobook-pipeline) | Python pipeline that turns a Markdown manuscript into a chaptered audiobook with an offline TTS model: text normalization, SHA-256-pinned model files, no-shell ffmpeg calls, loudness normalization, ID3 chapter markers; 27 tests, pip-audit and gitleaks in CI |
-
-### 📖 Publications
-
-**Chedaverse: The Trading Guide** (self-published, 2026). A rulebook for trading micro futures, built around hard risk limits, a go/no-go gate and a weekly review of rule breaks. The 3 h 48 min audio edition was produced with the audiobook pipeline above.
-
+| [**aws-security-baseline**](https://github.com/stephenbcollins-2025/aws-security-baseline) | Terraform for CloudTrail, GuardDuty, AWS Config (15 rules), KMS and ATT&CK-mapped CloudWatch alarms; read-only boto3 auditor with 11 moto tests; four NIST 800-61 cloud incident playbooks; Checkov in CI |
+| [**splunk-detections-mitre**](https://github.com/stephenbcollins-2025/splunk-detections-mitre) | 10 Splunk detections along the ransomware kill chain as detection-as-code, each with a Sigma version for other SIEMs; ATT&CK mapping, tuning notes, response runbooks; CI validates and converts every rule |
+| [**grc-starter-kit**](https://github.com/stephenbcollins-2025/grc-starter-kit) | NIST CSF 2.0 gap assessment, scored risk register, crosswalk across 6 frameworks (CSF, CIS, ISO 27001, SOC 2, PCI DSS, HIPAA), six policies, a scored vendor risk questionnaire, generated leadership report |
+| [**market-intelligence-pipeline**](https://github.com/stephenbcollins-2025/market-intelligence-pipeline) | Security case study of a serverless webhook pipeline I run daily: STRIDE threat model, fail-closed auth, formula- and prompt-injection defenses, rate-limit back-off, seven blameless incident write-ups, 15 tests and CI secret scanning |
+| [**security-ai-field-guide**](https://github.com/stephenbcollins-2025/security-ai-field-guide) · [site](https://stephenbcollins-2025.github.io/security-ai-field-guide/) | Cybersecurity and AI security study guide: prompt injection, OWASP Top 10 for LLM applications, NIST AI RMF, plus Linux, networking, GRC and blue-team commands, with primary sources on every page |
+| [**audiobook-pipeline**](https://github.com/stephenbcollins-2025/audiobook-pipeline) | Offline text-to-speech pipeline built with supply-chain controls: SHA-256-pinned model files, no-shell ffmpeg calls, pip-audit and gitleaks in CI; 27 tests. Used to produce the audio edition of a book I wrote |
 
 ### 🛠️ Toolbox
 
-**Security:** Splunk · Wireshark · Nessus · Burp Suite · Metasploit · Kali Linux · MITRE ATT&CK · OWASP Top 10<br>
-**Cloud:** AWS (IAM, CloudTrail, GuardDuty, Config, VPC, S3) · Azure AD · Google Workspace / Apps Script<br>
-**Code & automation:** Python · PowerShell · Bash · JavaScript · SQL · GitHub Actions<br>
-**Frameworks:** NIST CSF 2.0 · ISO 27001 · SOC 2 · PCI-DSS · HIPAA · CIS Controls
+**Used in these repos:** Splunk SPL · Sigma · Terraform · AWS (IAM, CloudTrail, GuardDuty, Config, KMS, CloudWatch, EventBridge, SNS) · Python · boto3 · Checkov · MITRE ATT&CK · Google Apps Script · GitHub Actions<br>
+**Lab experience:** Wireshark · Nessus · Burp Suite · Metasploit · Kali Linux · Active Directory · Azure AD · PowerShell · Bash · SQL<br>
+**Frameworks:** NIST CSF 2.0 · NIST AI RMF · ISO 27001 · SOC 2 · PCI DSS · HIPAA · CIS Controls · OWASP Top 10 and LLM Top 10
 
 ### 📫 Connect
 
