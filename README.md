@@ -1,18 +1,21 @@
 ### Hi, I'm Stephen Collins
 
-**Cybersecurity and cloud security professional** in Nashville, TN. I build and operate security automation, cloud detections and GRC tooling, and I test what I build: a live webhook pipeline with a threat model and incident log, 10 ATT&CK-mapped Splunk rules with Sigma twins replayed against 37,000 recorded attack events, a Checkov-clean AWS baseline, a six-framework control crosswalk, and CI on every repo.
+**I make security make sense, for the customer, the engineer and the person logging in for the first time.**
 
-- **Focus:** SOC operations · cloud security (AWS) · detection engineering · GRC (NIST CSF 2.0, CIS, SOC 2, PCI DSS, HIPAA)
-- **Certifications:** CompTIA Security+ (DoD 8570 IAT II) · CompTIA A+ · Google Cybersecurity Certificate
-- **In progress:** AWS Solutions Architect Associate · CISSP track · B.S. Cybersecurity Management (MTSU)
-- **Education:** University of Tennessee · Middle Tennessee State University · Vanderbilt University Cybersecurity Boot Camp, top of cohort
-- **Background:** financial-services compliance (PCI DSS, SOX), fleet and physical security operations, enterprise customer success at Dell Technologies
-- **Open to:** SOC analyst, cloud security, GRC and security engineering roles (remote or relocation)
-- **Currently:** deploying the AWS baseline to a sandbox for evidence, replaying the remaining Splunk rules against brute-force and ransomware datasets, and studying for AWS SAA
+I teach CompTIA Security+ in Nashville, TN, and lead operations for a fleet of 100+ Teslas, where I have recovered more than 15 stolen or misused vehicles. Before that I was a Customer Success Manager at Boomi, a Dell Technologies business. The projects below are how I practice: built, tested and documented in the open.
+
+- **Now:** Technical Educator and IT Support Instructor at More Computing Learning Services · Lead Fleet Operator at Resla, part of EquipmentShare
+- **Before:** Customer Success Manager and Enterprise Sales Development at Boomi · contract security at data centers and financial institutions · corporate payments sales at FLEETCOR (now Corpay)
+- **Certifications:** CompTIA Security+ · CompTIA A+ · Google Cybersecurity Professional Certificate
+- **Education:** Vanderbilt University Cybersecurity Boot Camp, top of class, 2024 · B.S. coursework in Computer Information Systems at Middle Tennessee State University, 32 credit hours remaining
+- **Studying for:** AWS Solutions Architect Associate
+- **Open to:** customer success and technical account management at security companies, technical training, GRC and customer assurance, fraud and risk, and security operations (remote or relocation)
 
 ---
 
 ### Featured projects
+
+These are personal projects, not paid security engineering work.
 
 | Project | What it shows |
 |---|---|
@@ -26,9 +29,9 @@
 ### Toolbox
 
 **Used in these repos:** Splunk SPL · Sigma · Terraform · AWS (IAM, CloudTrail, GuardDuty, Config, KMS, CloudWatch, EventBridge, SNS) · Python · boto3 · Checkov · MITRE ATT&CK · Google Apps Script · GitHub Actions<br>
-**Lab experience:** Wireshark · Nessus · Burp Suite · Metasploit · Kali Linux · Active Directory · Azure AD · PowerShell · Bash · SQL<br>
-**Frameworks:** NIST CSF 2.0 · NIST AI RMF · ISO 27001 · SOC 2 · PCI DSS · HIPAA · CIS Controls · OWASP Top 10 and LLM Top 10
+**Lab and coursework:** Wireshark · Nessus · Burp Suite · Metasploit · Kali Linux · Active Directory · Azure AD · PowerShell · Bash · SQL<br>
+**Frameworks studied or mapped:** NIST CSF 2.0 · NIST AI RMF · ISO 27001 · SOC 2 · PCI DSS · HIPAA · CIS Controls · OWASP Top 10 and LLM Top 10
 
 ### Connect
 
-[LinkedIn](https://linkedin.com/in/stephen-b-collins) · StephenBCollins91@gmail.com
+[LinkedIn](https://www.linkedin.com/in/stephen-b-collins) · StephenBCollins91@gmail.com
