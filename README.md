@@ -1,6 +1,6 @@
 ### Hi, I'm Stephen Collins
 
-**I make security make sense, for the customer, the engineer and the person logging in for the first time.**
+**Security+ certified educator and operations lead. I build Splunk detections, AWS baselines and GRC tools, then explain them in plain English.**
 
 I teach CompTIA Security+ in Nashville, TN, and lead operations for a fleet of 100+ Teslas, where I have recovered more than 15 stolen or misused vehicles. Before that I was a Customer Success Manager at Boomi, a Dell Technologies business. The projects below are how I practice: built, tested and documented in the open.
 
